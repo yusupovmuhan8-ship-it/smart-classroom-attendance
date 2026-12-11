@@ -1,0 +1,5 @@
+# Dashboard server (runs on any computer)
+flask
+requests
+# Raspberry Pi parts: see face_recognition/requirements.txt
+# plus adafruit-circuitpython-dht and RPi.GPIO for the sensors

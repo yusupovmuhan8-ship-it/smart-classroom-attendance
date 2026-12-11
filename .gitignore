@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Runtime data and logs
+face_recognition/attendance_data.json
+attendance_data.json
+sensor_data/
+*.log
+dht22_log.txt
+
+# Trained face model (contains biometric data of real people)
+*.pkl
+
+# Media and OS files
+*.mov
+*.MOV
+*.mp4
+.DS_Store

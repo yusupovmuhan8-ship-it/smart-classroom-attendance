@@ -4,7 +4,7 @@ An IoT system for a classroom, built on a Raspberry Pi. When a PIR motion sensor
 
 Team project for the **Vertically Integrated Projects (VIP)** course at **Inha University**, supervised by Prof. Mehdi Pirahandeh, Prof. Vijay Kakani and Prof. Serrao Pruthvi Loy Rozario. Final presentation and demo: 11 December 2025.
 
-**My role:** Mukhammed Yusupov, team of six students. I wrote the code for the hardware side: reading the sensors (PIR motion, DHT22 temperature/humidity, gas sensor) and sending that data to the web dashboard.
+**My role:** Mukhammed Yusupov, team of six students. I wrote the code for the hardware side: the mainboard code, connecting the sensors (PIR motion, DHT22 temperature/humidity, gas sensor) to the ESP32, and sending that data to the web dashboard.
 
 ## Problem
 
